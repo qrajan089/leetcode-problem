@@ -1,11 +1,11 @@
 class Cashier {
 public:
-      int n;
+    int n;
     int discount;
     unordered_map<int, int> mp;
     int customer_number = 0;
+
     Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {
-     
         this->n = n;
         this->discount = discount;
         for(int i = 0; i < products.size(); i++) {
@@ -28,7 +28,7 @@ public:
 
         if(customer_number == n) {
             customer_number = 0;
-            bill = bill * ((100 - discount) / 100.0); 
+            bill = bill * ((100 - discount) / 100.0);  
         }
 
         return bill;
