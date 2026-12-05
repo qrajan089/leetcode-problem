@@ -1,8 +1,9 @@
 class Solution {
 public:
     string resultingString(string s) {
+
         
-        string st;  
+        string st; 
 
         for(char &ch : s) {
             if(!st.empty()) {
@@ -20,3 +21,4 @@ public:
         
     }
 };
+
