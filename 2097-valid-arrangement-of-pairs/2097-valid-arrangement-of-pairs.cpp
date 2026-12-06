@@ -1,11 +1,13 @@
+
 class Solution {
 public:
     vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
-      
+    
         unordered_map<int, vector<int>> adj;
- 
+        
+
         unordered_map<int, int> indegree, outdegree;
-     
+       
 
         for(auto& edge : pairs) {
             int u = edge[0];
@@ -40,9 +42,7 @@ public:
                 st.pop();
             }
         }
-
-
-     
+ 
         reverse(begin(EulerPath), end(EulerPath));
         vector<vector<int>> result;
         for(int i = 0; i < EulerPath.size()-1; i++) {
